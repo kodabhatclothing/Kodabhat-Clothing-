@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kodabhat Clothing | 180 GSM Oversized Streetwear - Buy 2 @ ₹999</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-neutral-100 text-neutral-900 antialiased pb-20">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-black text-amber-400 text-[11px] sm:text-xs font-black uppercase tracking-wider py-2 px-3 text-center flex items-center justify-center gap-2">
+    <span>🔥 SPECIAL DROP: BUY ANY 2 OVERSIZED TEES @ ₹999 (FLAT ₹199 OFF) • FREE COD ALL INDIA</span>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-neutral-200 sticky top-0 z-40 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="bg-black text-white w-9 h-9 flex items-center justify-center font-black rounded text-sm">
+          KC
+        </div>
+        <div>
+          <h1 class="font-black text-xl sm:text-2xl uppercase tracking-tight text-neutral-950 leading-none">
+            KODABHAT CLOTHING
+          </h1>
+          <span class="text-[9px] font-bold text-neutral-500 uppercase tracking-widest">
+            180 GSM Heavyweight Streetwear
+          </span>
+        </div>
+      </div>
+
+      <!-- Quick WhatsApp & Cart Button -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="https://wa.me/919926107490" target="_blank" class="hidden sm:flex items-center gap-1.5 bg-[#25D366] text-white px-3 py-1.5 rounded-full text-xs font-extrabold hover:bg-emerald-600 transition">
+          <i class="fab fa-whatsapp"></i> +91 99261 07490
+        </a>
+        <button onclick="openCart()" class="relative bg-black text-white px-3.5 py-2 rounded-lg text-xs font-black flex items-center gap-2 hover:bg-neutral-800 transition">
+          <i class="fas fa-shopping-bag"></i>
+          <span>BAG</span>
+          <span id="cartCountBadge" class="bg-amber-400 text-black w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-black">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="bg-neutral-900 text-white py-10 px-4 text-center">
+    <div class="max-w-3xl mx-auto space-y-3">
+      <span class="bg-amber-400 text-black text-[10px] font-black uppercase px-3 py-1 rounded-full tracking-wider">
+        🔥 100% Bio-Washed Super Combed Cotton
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight leading-tight">
+        HEAVYWEIGHT 180 GSM OVERSIZED TEES
+      </h2>
+      <p class="text-xs sm:text-sm text-neutral-300">
+        Drop shoulder boxy fit designed for Indian weather. Buy 2 @ ₹999 with Fast COD & Instant Dispatch.
+      </p>
+      <div class="pt-2 flex flex-wrap items-center justify-center gap-3 text-xs font-bold text-neutral-300">
+        <span><i class="fas fa-truck text-amber-400"></i> Free All India Delivery</span>
+        <span>•</span>
+        <span><i class="fas fa-money-bill-wave text-emerald-400"></i> Cash on Delivery (COD)</span>
+        <span>•</span>
+        <span><i class="fas fa-map-marker-alt text-rose-400"></i> Janjgir-Champa, Chhattisgarh</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combo Alert Bar -->
+  <div class="max-w-6xl mx-auto px-4 mt-6">
+    <div class="bg-amber-400 border border-amber-500 rounded-xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-black">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-black text-amber-400 rounded-lg flex items-center justify-center font-black text-lg">
+          2X
+        </div>
+        <div>
+          <div class="font-black text-sm uppercase">BUY ANY 2 TEES FOR JUST ₹999!</div>
+          <div class="text-xs font-semibold text-neutral-800">Add any 2 t-shirts to your cart and auto-save ₹199 instantly.</div>
+        </div>
+      </div>
+      <button onclick="document.getElementById('productsSection').scrollIntoView({behavior: 'smooth'})" class="bg-black text-white px-5 py-2 rounded-lg text-xs font-black uppercase tracking-wider hover:bg-neutral-800 transition whitespace-nowrap">
+        SHOP COLLECTION
+      </button>
+    </div>
+  </div>
+
+  <!-- Products Catalog Section -->
+  <section id="productsSection" class="max-w-6xl mx-auto px-4 py-10">
+    <div class="text-center mb-8">
+      <h3 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-900">
+        TRENDING STREETWEAR DROPS
+      </h3>
+      <p class="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
+        Select your size and click "Add to Bag" or "Buy Now" to place order on WhatsApp & Gmail.
+      </p>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Injected via JavaScript -->
+    </div>
+  </section>
+
+  <!-- Checkout / Address Modal -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-3 hidden">
+    <div class="bg-white text-neutral-900 rounded-xl max-w-2xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      
+      <!-- Modal Header -->
+      <div class="p-4 bg-neutral-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-shield-alt text-emerald-400"></i>
+          <span class="font-black text-sm sm:text-base uppercase tracking-wide">KODABHAT CLOTHING - ORDER FORM</span>
+        </div>
+        <button onclick="closeCheckout()" class="text-neutral-400 hover:text-white text-lg px-2">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <form id="orderForm" onsubmit="handleOrderSubmit(event)" class="p-4 sm:p-6 overflow-y-auto space-y-4">
+        
+        <!-- Cart Summary Box -->
+        <div class="bg-neutral-50 border border-neutral-200 rounded-lg p-3 text-xs space-y-1.5">
+          <div class="font-black text-neutral-800 uppercase flex items-center justify-between">
+            <span>SELECTED ITEMS IN BAG</span>
+            <span id="formItemCount" class="text-neutral-500 font-bold">0 Items</span>
+          </div>
+          <div id="formItemList" class="space-y-1 text-[11px] text-neutral-700 max-h-24 overflow-y-auto">
+            <!-- Items listed here -->
+          </div>
+          <div class="border-t border-neutral-200 pt-1.5 flex justify-between font-black text-sm text-neutral-950">
+            <span>TOTAL AMOUNT PAYABLE:</span>
+            <span id="formTotalAmount" class="text-emerald-700">₹0</span>
+          </div>
+        </div>
+
+        <!-- 1. Customer Shipping Address -->
+        <div class="space-y-3">
+          <div class="font-black text-xs uppercase tracking-wider text-neutral-900 flex items-center gap-1.5">
+            <i class="fas fa-map-marker-alt text-neutral-700"></i>
+            <span>1. DELIVERY ADDRESS (ALL INDIA DELIVERY)</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">Customer Full Name *</label>
+              <input type="text" id="custName" required placeholder="Apna poora naam" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-semibold">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">WhatsApp / Phone Number *</label>
+              <input type="tel" id="custPhone" required maxlength="10" placeholder="10-digit number (e.g. 9926107490)" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-semibold">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">Email Address (Optional)</label>
+              <input type="email" id="custEmail" placeholder="apka-email@gmail.com" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-medium">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">Pincode *</label>
+              <input type="text" id="custPincode" required maxlength="6" placeholder="6-digit pincode (e.g. 495556)" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-semibold">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">Complete Address (House No / Colony / Ward) *</label>
+            <textarea id="custAddress" required rows="2" placeholder="House No, Ward/Street, Area..." class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-medium"></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">Nearby Landmark</label>
+              <input type="text" id="custLandmark" placeholder="Near School / Temple" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">City / Town *</label>
+              <input type="text" id="custCity" required placeholder="City name" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-medium">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-neutral-600 mb-1">State *</label>
+              <select id="custState" class="w-full bg-neutral-50 border border-neutral-300 p-2.5 rounded text-xs focus:outline-none focus:border-black font-semibold">
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Odisha">Odisha</option>
+                <option value="Jharkhand">Jharkhand</option>
+                <option value="Other">Other State</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Payment Method Selector -->
+        <div class="space-y-3 border-t border-neutral-200 pt-3">
+          <div class="font-black text-xs uppercase tracking-wider text-neutral-900 flex items-center gap-1.5">
+            <i class="fas fa-wallet text-neutral-700"></i>
+            <span>2. PAYMENT METHOD (COD YA PREPAID)</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="p-3 border-2 rounded-lg cursor-pointer flex items-center justify-between bg-neutral-50 hover:border-black transition">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="payMethod" value="COD" checked onchange="togglePaymentView()" class="accent-black">
+                <div>
+                  <div class="text-xs font-black uppercase">CASH ON DELIVERY (COD)</div>
+                  <div class="text-[10px] text-neutral-500">Pay at your doorstep upon arrival</div>
+                </div>
+              </div>
+              <span class="text-[9px] bg-emerald-600 text-white font-black px-1.5 py-0.5 rounded">FREE COD</span>
+            </label>
+
+            <label class="p-3 border-2 rounded-lg cursor-pointer flex items-center justify-between bg-neutral-50 hover:border-black transition">
+              <div class="flex items-center gap-2">
+                <input type="radio" name="payMethod" value="PREPAID" onchange="togglePaymentView()" class="accent-black">
+                <div>
+                  <div class="text-xs font-black uppercase">PREPAID (INSTANT UPI / QR)</div>
+                  <div class="text-[10px] text-neutral-500">GPay, PhonePe, Paytm QR Code</div>
+                </div>
+              </div>
+              <span class="text-[9px] bg-black text-amber-400 font-black px-1.5 py-0.5 rounded">FAST DISPATCH</span>
+            </label>
+          </div>
+
+          <!-- PhonePe / UPI Prepaid Box (Hidden initially) -->
+          <div id="upiBox" class="hidden p-4 bg-gradient-to-b from-purple-50 to-purple-100/50 border-2 border-purple-300 rounded-xl space-y-3 text-xs">
+            <div class="flex items-center justify-between border-b border-purple-200 pb-2">
+              <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-full bg-[#5f259f] text-white flex items-center justify-center font-bold text-sm">
+                  पे
+                </div>
+                <span class="font-black text-xs text-[#29134a] uppercase">PhonePe & All UPI Accepted</span>
+              </div>
+              <span class="text-[10px] bg-emerald-600 text-white font-black px-2 py-0.5 rounded">100% SECURE</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <div class="relative p-2 bg-white rounded-lg border border-neutral-300 shadow-sm flex flex-col items-center shrink-0">
+                <div class="relative flex items-center justify-center">
+                  <img id="upiQrImg" src="" alt="PhonePe QR Code" class="w-36 h-36 bg-white rounded">
+                  <div class="absolute w-8 h-8 bg-black text-white rounded-full flex items-center justify-center border-2 border-white shadow font-bold text-sm pointer-events-none">
+                    पे
+                  </div>
+                </div>
+                <span class="text-[10px] font-black text-neutral-800 uppercase mt-1">Scan & Pay via PhonePe</span>
+              </div>
+
+              <div class="flex-1 space-y-2 text-[11px] text-neutral-700 w-full">
+                <div class="bg-white p-2.5 rounded border border-neutral-200">
+                  <div class="text-[10px] text-neutral-500 font-bold uppercase">Merchant UPI ID:</div>
+                  <div class="font-mono font-black text-xs text-neutral-900 mt-0.5 flex items-center justify-between">
+                    <span>9926107490@upi</span>
+                    <button type="button" class="text-[10px] bg-neutral-900 text-white px-2 py-0.5 rounded font-bold" onclick='navigator.clipboard.writeText("9926107490@upi"); alert("UPI ID Copied: 9926107490@upi");'>COPY</button>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-1 text-[10px] font-bold">
+                  <span class="bg-[#5f259f] text-white px-1.5 py-0.5 rounded">PhonePe</span>
+                  <span class="bg-[#4285F4] text-white px-1.5 py-0.5 rounded">GPay</span>
+                  <span class="bg-[#002970] text-white px-1.5 py-0.5 rounded">Paytm</span>
+                  <span class="bg-neutral-800 text-white px-1.5 py-0.5 rounded">BHIM / Cred</span>
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-neutral-700 uppercase mb-0.5">UPI UTR / Transaction No. (Optional):</label>
+                  <input type="text" id="custUtr" placeholder="Enter 12-digit UTR Number after payment" class="w-full bg-white border border-neutral-300 p-2 rounded text-xs font-mono">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="submitBtn" class="w-full bg-black hover:bg-neutral-800 text-white py-3.5 rounded-lg font-black text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition shadow-md">
+          <i class="fab fa-whatsapp text-emerald-400 text-base"></i>
+          <span>PLACE ORDER & SEND TO WHATSAPP (+91 99261 07490)</span>
+        </button>
+
+        <p class="text-[10px] text-center text-neutral-500 font-bold">
+          🔒 Order details will automatically be sent to WhatsApp (+91 99261 07490) and Email (kodabhatclothing@gmail.com).
+        </p>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex justify-end hidden">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl">
+      <div class="p-4 bg-neutral-900 text-white flex items-center justify-between">
+        <h3 class="font-black text-sm uppercase tracking-wide">YOUR SHOPPING BAG</h3>
+        <button onclick="closeCart()" class="text-neutral-400 hover:text-white text-lg px-2">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Cart Item list -->
+      <div id="cartItemList" class="flex-1 overflow-y-auto p-4 space-y-3">
+        <!-- Injected via JS -->
+      </div>
+
+      <!-- Cart Bottom Checkout -->
+      <div class="p-4 border-t border-neutral-200 bg-neutral-50 space-y-3">
+        <div id="comboNotice" class="text-xs bg-amber-100 text-amber-900 font-bold p-2 rounded hidden">
+          🎉 Buy 2 @ ₹999 Combo Active! Saved ₹199
+        </div>
+        <div class="flex justify-between font-black text-sm">
+          <span>TOTAL:</span>
+          <span id="cartDrawerTotal">₹0</span>
+        </div>
+        <button onclick="proceedToCheckout()" class="w-full bg-black hover:bg-neutral-800 text-white py-3 rounded-lg font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+          <span>PROCEED TO CHECKOUT</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-neutral-900 text-neutral-400 py-8 px-4 text-xs mt-12 border-t border-neutral-800">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-black text-white text-base">KODABHAT CLOTHING</div>
+        <p class="text-[11px] text-neutral-400 mt-1">Pamgarh, Janjgir-Champa, Chhattisgarh, India</p>
+        <p class="text-[11px] text-neutral-400">WhatsApp: +91 99261 07490 | Email: kodabhatclothing@gmail.com</p>
+      </div>
+      <div>
+        <a href="https://wa.me/919926107490" target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded-full font-bold text-xs">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Script -->
+  <script>
+    const PRODUCTS = [
+      {
+        id: 'kc-noir-black',
+        name: 'Kodabhat Signature 180 GSM Oversized Black Tee',
+        price: 599,
+        mrp: 999,
+        tag: 'BESTSELLER',
+        image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80',
+        desc: '100% Super Combed Heavyweight 180 GSM Cotton. Relaxed drop-shoulder cut.'
+      },
+      {
+        id: 'kc-cyber-acid',
+        name: 'Cyber Acid Oversized Heavyweight Graphic Tee',
+        price: 599,
+        mrp: 1099,
+        tag: 'TRENDING',
+        image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80',
+        desc: 'High-density puff graphic back print with 180 GSM bio-washed fabric.'
+      },
+      {
+        id: 'kc-minimal-beige',
+        name: 'Sand Beige Minimal Typo Oversized Tee',
+        price: 599,
+        mrp: 999,
+        tag: 'CLEAN CUT',
+        image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=80',
+        desc: 'Subtle high-density chest typography. Ultra-soft breathable feel.'
+      },
+      {
+        id: 'kc-tokyo-phantom',
+        name: 'Tokyo Phantom Kanji Oversized Backprint Tee',
+        price: 599,
+        mrp: 1199,
+        tag: 'HOT DROP',
+        image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=600&q=80',
+        desc: 'Japanese cyberpunk inspired typography print on pitch black 180 GSM cotton.'
+      }
+    ];
+
+    let cart = [];
+
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      grid.innerHTML = PRODUCTS.map(p => `
+        <div class="bg-white rounded-xl border border-neutral-200 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col">
+          <div class="relative bg-neutral-100 aspect-square overflow-hidden">
+            <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover">
+            <span class="absolute top-2 left-2 bg-black text-white text-[9px] font-black uppercase px-2 py-0.5 rounded">
+              ${p.tag}
+            </span>
+            <span class="absolute bottom-2 right-2 bg-amber-400 text-black text-[9px] font-black uppercase px-2 py-0.5 rounded">
+              BUY 2 @ ₹999
+            </span>
+          </div>
+
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+            <div>
+              <h4 class="font-extrabold text-sm text-neutral-900 uppercase leading-snug">${p.name}</h4>
+              <p class="text-[11px] text-neutral-500 mt-1">${p.desc}</p>
+            </div>
+
+            <!-- Size Selector -->
+            <div>
+              <div class="text-[10px] font-bold uppercase text-neutral-600 mb-1">Select Size:</div>
+              <div class="flex gap-1.5" id="size-options-${p.id}">
+                ${['S', 'M', 'L', 'XL', 'XXL'].map((sz, i) => `
+                  <button type="button" onclick="selectSize('${p.id}', '${sz}')" class="size-btn-${p.id} w-7 h-7 rounded border border-neutral-300 text-xs font-bold ${i === 2 ? 'bg-black text-white border-black' : 'bg-white text-neutral-800'}">
+                    ${sz}
+                  </button>
+                `).join('')}
+              </div>
+              <input type="hidden" id="selected-size-${p.id}" value="L">
+            </div>
+
+            <!-- Price & Buy Button -->
+            <div class="pt-2 border-t border-neutral-100 flex items-center justify-between">
+              <div>
+                <div class="text-base font-black text-neutral-950">₹${p.price}</div>
+                <div class="text-[10px] text-neutral-400 line-through font-semibold">MRP ₹${p.mrp}</div>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="addToCart('${p.id}', false)" class="bg-neutral-100 hover:bg-neutral-200 text-black p-2 rounded text-xs font-bold" title="Add to Bag">
+                  <i class="fas fa-shopping-bag"></i>
+                </button>
+                <button onclick="addToCart('${p.id}', true)" class="bg-black hover:bg-neutral-800 text-white px-3.5 py-2 rounded text-xs font-black uppercase tracking-wider">
+                  BUY NOW
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function selectSize(prodId, size) {
+      document.getElementById('selected-size-' + prodId).value = size;
+      const btns = document.querySelectorAll('.size-btn-' + prodId);
+      btns.forEach(b => {
+        if (b.innerText.trim() === size) {
+          b.className = `size-btn-${prodId} w-7 h-7 rounded border border-black bg-black text-white text-xs font-bold`;
+        } else {
+          b.className = `size-btn-${prodId} w-7 h-7 rounded border border-neutral-300 bg-white text-neutral-800 text-xs font-bold`;
+        }
+      });
+    }
+
+    function addToCart(prodId, buyNow) {
+      const prod = PRODUCTS.find(p => p.id === prodId);
+      const size = document.getElementById('selected-size-' + prodId).value;
+
+      const existingIndex = cart.findIndex(item => item.id === prodId && item.size === size);
+      if (existingIndex > -1) {
+        cart[existingIndex].qty += 1;
+      } else {
+        cart.push({ ...prod, size: size, qty: 1 });
+      }
+
+      updateCartUI();
+
+      if (buyNow) {
+        openCheckout();
+      } else {
+        openCart();
+      }
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cartCountBadge').innerText = totalCount;
+
+      const cartList = document.getElementById('cartItemList');
+      if (cart.length === 0) {
+        cartList.innerHTML = '<div class="text-center text-xs text-neutral-400 py-10">Your bag is empty. Add tees to get Buy 2 @ ₹999 offer!</div>';
+      } else {
+        cartList.innerHTML = cart.map((item, idx) => `
+          <div class="flex items-center gap-3 bg-neutral-50 p-2 rounded border border-neutral-200">
+            <img src="${item.image}" class="w-12 h-12 object-cover rounded">
+            <div class="flex-1 min-w-0 text-xs">
+              <div class="font-bold text-neutral-900 truncate">${item.name}</div>
+              <div class="text-neutral-500 text-[10px]">Size: ${item.size} • Qty: ${item.qty}</div>
+              <div class="font-black text-black">₹${item.price * item.qty}</div>
+            </div>
+            <button onclick="removeCartItem(${idx})" class="text-neutral-400 hover:text-red-600 p-1 text-xs">
+              <i class="fas fa-trash"></i>
+            </button>
+          </div>
+        `).join('');
+      }
+
+      const rawTotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const comboPairs = Math.floor(totalCount / 2);
+      const discount = comboPairs * 199;
+      const finalTotal = rawTotal - discount;
+
+      const notice = document.getElementById('comboNotice');
+      if (comboPairs > 0) {
+        notice.classList.remove('hidden');
+        notice.innerText = `🎉 Buy 2 @ ₹999 Combo Active! Saved ₹${discount}`;
+      } else {
+        notice.classList.add('hidden');
+      }
+
+      document.getElementById('cartDrawerTotal').innerText = `₹${finalTotal}`;
+    }
+
+    function removeCartItem(idx) {
+      cart.splice(idx, 1);
+      updateCartUI();
+    }
+
+    function openCart() {
+      document.getElementById('cartDrawer').classList.remove('hidden');
+    }
+
+    function closeCart() {
+      document.getElementById('cartDrawer').classList.add('hidden');
+    }
+
+    function proceedToCheckout() {
+      closeCart();
+      openCheckout();
+    }
+
+    function openCheckout() {
+      if (cart.length === 0) {
+        alert('Please add at least 1 t-shirt to bag!');
+        return;
+      }
+
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const rawTotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const comboPairs = Math.floor(totalCount / 2);
+      const discount = comboPairs * 199;
+      const finalTotal = rawTotal - discount;
+
+      document.getElementById('formItemCount').innerText = `${totalCount} T-Shirts`;
+      document.getElementById('formItemList').innerHTML = cart.map(i => `
+        <div class="flex justify-between">
+          <span>• ${i.name} (Size: ${i.size}, Qty: ${i.qty})</span>
+          <span class="font-bold">₹${i.price * i.qty}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('formTotalAmount').innerText = `₹${finalTotal}`;
+
+      // Update UPI QR
+      const upiPayLink = `upi://pay?pa=9926107490@upi&pn=Kodabhat%20Clothing&am=${finalTotal}&cu=INR&tn=Kodabhat%20Order`;
+      document.getElementById('upiQrImg').src = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(upiPayLink)}`;
+
+      document.getElementById('checkoutModal').classList.remove('hidden');
+    }
+
+    function closeCheckout() {
+      document.getElementById('checkoutModal').classList.add('hidden');
+    }
+
+    function togglePaymentView() {
+      const isPrepaid = document.querySelector('input[name="payMethod"]:checked').value === 'PREPAID';
+      document.getElementById('upiBox').classList.toggle('hidden', !isPrepaid);
+    }
+
+    function handleOrderSubmit(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const email = document.getElementById('custEmail').value.trim();
+      const pincode = document.getElementById('custPincode').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      const landmark = document.getElementById('custLandmark').value.trim();
+      const city = document.getElementById('custCity').value.trim();
+      const state = document.getElementById('custState').value;
+      const paymentMethod = document.querySelector('input[name="payMethod"]:checked').value;
+      const utr = document.getElementById('custUtr')?.value.trim() || '';
+
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const rawTotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const comboPairs = Math.floor(totalCount / 2);
+      const discount = comboPairs * 199;
+      const finalTotal = rawTotal - discount;
+      const orderId = 'KC-' + Math.floor(100000 + Math.random() * 900000);
+
+      // Build Items text
+      const itemsText = cart.map((i, idx) => `${idx + 1}. *${i.name}* (Size: ${i.size}, Qty: ${i.qty}) - ₹${i.price * i.qty}`).join('\n');
+
+      const payText = paymentMethod === 'COD' ? '💵 CASH ON DELIVERY (COD)' : `⚡ PREPAID ONLINE (UPI) ${utr ? `[UTR: ${utr}]` : ''}`;
+
+      const waMessage = `🛍️ *NEW ORDER - KODABHAT CLOTHING*\n` +
+        `━━━━━━━━━━━━━━━━━━━━━\n` +
+        `🆔 *Order ID:* ${orderId}\n` +
+        `📅 *Date:* ${new Date().toLocaleDateString('en-IN')}\n\n` +
+        `📦 *ITEMS ORDERED:*\n${itemsText}\n\n` +
+        `💰 *BILLING SUMMARY:*\n` +
+        `• Subtotal: ₹${rawTotal}\n` +
+        (discount > 0 ? `• Buy 2 @ ₹999 Savings: -₹${discount}\n` : '') +
+        `• Delivery: FREE (₹0)\n` +
+        `• *TOTAL AMOUNT: ₹${finalTotal}*\n` +
+        `• *Payment Mode:* ${payText}\n\n` +
+        `📍 *DELIVERY ADDRESS:*\n` +
+        `• *Name:* ${name}\n` +
+        `• *Mobile:* ${phone}\n` +
+        (email ? `• *Email:* ${email}\n` : '') +
+        `• *Address:* ${address}\n` +
+        (landmark ? `• *Landmark:* ${landmark}\n` : '') +
+        `• *City:* ${city}\n` +
+        `• *State:* ${state}\n` +
+        `• *Pincode:* ${pincode}\n` +
+        `━━━━━━━━━━━━━━━━━━━━━\n` +
+        `✅ Please confirm and dispatch my order!`;
+
+      // 1. Send to Gmail via FormSubmit (kodabhatclothing@gmail.com)
+      try {
+        fetch('https://formsubmit.co/ajax/kodabhatclothing@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            _subject: `🔥 New Order from ${name} (₹${finalTotal}) - ${orderId}`,
+            orderId: orderId,
+            customerName: name,
+            phone: phone,
+            email: email || 'N/A',
+            address: `${address}, ${landmark ? landmark + ', ' : ''}${city}, ${state} - ${pincode}`,
+            totalAmount: `₹${finalTotal}`,
+            paymentMethod: payText,
+            orderSummary: itemsText
+          })
+        }).catch(err => console.log(err));
+      } catch (err) {}
+
+      // 2. Direct WhatsApp URL
+      const waUrl = `https://wa.me/919926107490?text=${encodeURIComponent(waMessage)}`;
+
+      // 3. Clear cart & alert
+      alert(`🎉 Order ${orderId} Placed! Opening WhatsApp (+91 99261 07490) to confirm your order.`);
+      window.open(waUrl, '_blank');
+      
+      cart = [];
+      updateCartUI();
+      closeCheckout();
+    }
+
+    // Initialize Catalog
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
